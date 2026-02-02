@@ -1,0 +1,72 @@
+/* Wrapper */
+.search-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Card */
+.search-card {
+  width: 400px;
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* Heading */
+.search-card h2 {
+  text-align: center;
+  margin-bottom: 16px;
+  color: #333;
+}
+
+/* Input */
+.search-input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+  margin-bottom: 10px;
+  transition: 0.3s;
+}
+
+.search-input:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 6px rgba(74, 144, 226, 0.4);
+}
+
+/* Count */
+.search-count {
+  font-size: 13px;
+  margin-bottom: 10px;
+  color: #555;
+}
+
+/* List */
+.search-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.search-list li {
+  padding: 8px 10px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.search-list li:last-child {
+  border-bottom: none;
+}
+
+/* Highlight */
+.search-highlight {
+  background: yellow;
+  font-weight: bold;
+}

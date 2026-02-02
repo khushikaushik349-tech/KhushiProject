@@ -1,0 +1,87 @@
+/* WRAPPER */
+.progress-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1d2671, #c33764);
+  font-family: Arial, sans-serif;
+}
+
+/* CARD */
+.progress-card {
+  width: 420px;
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+.progress-card h2 {
+  text-align: center;
+  margin-bottom: 18px;
+  color: #333;
+}
+
+/* INPUTS */
+.progress-inputs {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.progress-inputs input {
+  width: 70px;
+  padding: 8px;
+  text-align: center;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+/* 🔥 THIS LINE WAS BREAKING — NOW FIXED */
+.progress-inputs input:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 5px rgba(108, 99, 255, 0.5);
+}
+
+/* MAIN BAR */
+.main-bar {
+  width: 100%;
+  height: 22px;
+  background: #eee;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.main-fill {
+  height: 100%;
+  color: #fff;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: width 0.4s ease;
+}
+
+/* SUB BARS */
+.sub-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sub-bar {
+  width: 100%;
+  height: 10px;
+  background: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.sub-fill {
+  height: 100%;
+  transition: width 0.4s ease;
+}
